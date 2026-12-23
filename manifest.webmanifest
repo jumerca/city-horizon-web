@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "City Horizon – Mayor’s Legacy",
+  "short_name": "City Horizon",
+  "description": "Bâtissez et gérez une ville française en 3D : routes, quartiers, services, économie et élections. Un jeu JLG Creative.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#0a2540",
+  "theme_color": "#0f3d68",
+  "categories": ["games", "simulation"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "screenshots": [
+    { "src": "icons/capture-large.jpg", "sizes": "1280x800", "type": "image/jpeg", "form_factor": "wide", "label": "Valmont-sur-Dordogne" },
+    { "src": "icons/capture-mobile.jpg", "sizes": "780x1688", "type": "image/jpeg", "form_factor": "narrow", "label": "Sur téléphone" }
+  ]
+}
