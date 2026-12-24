@@ -21,7 +21,7 @@
     { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
   ],
   "screenshots": [
-    { "src": "icons/capture-large.jpg", "sizes": "1280x800", "type": "image/jpeg", "form_factor": "wide", "label": "Valmont-sur-Dordogne" },
+    { "src": "icons/capture-large.jpg", "sizes": "1280x800", "type": "image/jpeg", "form_factor": "wide", "label": "Port-Azur" },
     { "src": "icons/capture-mobile.jpg", "sizes": "780x1688", "type": "image/jpeg", "form_factor": "narrow", "label": "Sur téléphone" }
   ]
 }
