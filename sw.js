@@ -1,6 +1,6 @@
 /* City Horizon : jeu disponible hors ligne. La liste des fichiers est injectée à la compilation. */
-const CACHE = 'city-horizon-fff51a789410';
-const FILES = ["./","assets/index-DETAPERf.js","assets/index-DSe3T4aZ.css","assets/outfit-latin-ext-wght-normal-DdQaqQDo.woff2","assets/outfit-latin-wght-normal-Bc-8i84L.woff2","assets/three-SzvKj5zR.js","assets/worker-5-tkqxbe.js","azur.json","icons/capture-large.jpg","icons/capture-mobile.jpg","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-192.png","icons/icon-maskable-512.png","icons/icon.svg","icons/partage.jpg","index.html","manifest.webmanifest","thumbs.webp","valmont.json"];
+const CACHE = 'city-horizon-661fa193385d';
+const FILES = ["./","assets/index-BMlq2HCp.js","assets/index-DDvdHA7j.css","assets/outfit-latin-ext-wght-normal-DdQaqQDo.woff2","assets/outfit-latin-wght-normal-Bc-8i84L.woff2","assets/three-CzS7N20Z.js","assets/worker-CZwK6o7G.js","azur.json","icons/capture-large.jpg","icons/capture-mobile.jpg","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-192.png","icons/icon-maskable-512.png","icons/icon.svg","icons/partage.jpg","index.html","manifest.webmanifest","thumbs.webp","valmont.json"];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith('city-horizon-') && n !== CACHE).map(n => caches.delete(n)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
